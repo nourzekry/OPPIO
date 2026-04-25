@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Icons" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="Contact.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            
+            <div class="logo">
+                <h1>Oppio</h1>
+            </div>    
+            <ul class="nav-info">
+                <li><a href="Home.html" class="home">Home</a></li>
+                <li><a href="Login.html" class="login">Login</a></li>
+                <li><a href="Sign_up.html"class="register">Register</a></li>
+                <li><a href="Contact.html" class="contact">Contact</a></li>
+            </ul>  
+          </nav>
+          <div class="sidebar" id="sidebar">
+            <span class="close-btn" onclick="toggleMenu()">&times;</span>
+            <h2 class="Categories">Categories</h2>
+            <a href="Home.html">Home</a>
+            <a href="Audi Official website/Home.html">Audi</a>
+            <a href="Rony/ro2.html">Rony</a>
+            <a href="Nour Beauty/index.html">Nour Beauty</a>
+            <a href="Yasmina/skinhome.html">Yasmina</a>
+          </div>
+        <br>
+        <div class="main">
+            <h1>Contact Us</h1>
+            <h3>Oppio is a modern shopping and business destination located in the heart of Sheikh Zayed. Visit us for a unique blend of retail, dining, and lifestyle experiences.</h3>
+        </div>
+    </header>
+    <div class="info">
+        <section class="communication">
+            <table class="contact-table">
+                <tr class="1st">
+                  <td class="Phone">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>207-8767-452</p>
+                  </td>
+                  <td class="Whatsapp">  
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Whatsapp</h3>
+                    <p>+20 1205852089</p>
+                  </td>
+                </tr>
+                <tr class="2nd">  
+                  <td class="email">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>Oppio@ymail.com</p>
+                  </td>
+                  <td class="shop">
+                    <i class="fas fa-store"></i>
+                    <h3>Our Shop</h3>
+                    <p>Oppio mall,<br> Sheikh Zayed</p>
+                  </td>
+                </tr>
+            </table>
+            
+            <!-- <div class="map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.123456789!2d30.977876901561!3d30.03857916432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14585b123456789%3A0xabcdef123456789!2sThe%20Gate%20Plaza%20Mall!5e0!3m2!1sen!2seg!4v1714825880000"
+                    height="350"
+                    style="border:0;">
+                </iframe>
+            </div> -->
+            
+            <div class="map">
+            <img src="image/map.jpg" width="400px">
+            </div>
+
+        </section>
+        <section class="Get">
+            <h1>Get In Touch</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit...</p>
+            <form class="data">
+                <label for="name">Name</label>
+                <br><br>
+                <input type="text"id="name" name="name" placeholder="Enter your name..">
+                <br><br>
+                <label for="email">Email</label>
+                <br><br>
+                <input type="email" id="email" name="email" placeholder="Example@gmail.com">
+                <br><br>
+                <label for="Sub">Subject</label>
+                <br><br>
+                <input type="text" id="Sub" name="subject" placeholder="Enter the subject..">
+                <br><br>
+                <label for="message">Message</label>
+                <br><br>
+                <textarea name="message" id="message" rows="5" placeholder="Let us know your feedback.."></textarea>
+                <br><br>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </div>
+
+    <script>
+        function toggleMenu() {
+          const sidebar = document.getElementById('sidebar');
+          sidebar.classList.toggle('active');
+        }
+      </script>
+</body>
+</html>

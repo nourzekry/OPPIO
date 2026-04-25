@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: url("image/Homepage_back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: playfair display black italic;}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+  background-color: #f1d1b2ac;
+  position: relative;
+  z-index: 1002; 
+}
+
+/* Menu Icon  */
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+  margin-right: 15px;
+  color: #391e1e;
+}
+
+/* Logo */
+.logo h1 { 
+  
+  color: #391e1e;
+  text-decoration: none;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.nav-info {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-info li {
+  margin: 10px 15px;
+  padding: 8px 20px;
+  
+
+}
+
+.nav-info a {
+  color: rgb(62, 24, 24);
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 700;
+  display: block;
+  padding: 15px 30px;
+}
+
+.nav-info a:hover {
+  color: #3a9d7a;
+  background-color: #faecb9c5;
+}
+
+.nav-info a.home {
+  color: #3a9d7a;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px; 
+  width: 250px;
+  height: 100%;
+  background-color: #222;
+  color: white;
+  padding-top: 50px;
+  transition: left 0.3s ease;
+  z-index: 10001;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+}
+.sidebar h2{
+  display: block;
+  padding: 15px 25px;
+}
+
+.sidebar a:hover {
+  background-color: #444;
+  transform: scale(1.05);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 40px;
+  cursor: pointer;
+  color: white;
+}
+
+
+

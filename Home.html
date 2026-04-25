@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- <meta http-equiv="refresh" content="4"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home page</title>
+  <link rel="stylesheet" href="Home.css">
+
+</head>
+<body>
+  <header class="navbar">
+    
+    <nav>
+      <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+      
+      <div class="logo">
+          <h1>Oppio</h1>
+      </div>    
+      <ul class="nav-info">
+          <li><a href="Home.html" class="home">Home</a></li>
+          <li><a href="Login.html" class="login">Login</a></li>
+          <li><a href="Sign_up.html"class="register">Register</a></li>
+          <li><a href="Contact.html" class="contact">Contact</a></li>
+      </ul>  
+    </nav>
+    <div class="sidebar" id="sidebar">
+      <span class="close-btn" onclick="toggleMenu()">&times;</span>
+      <h2 class="Categories">Categories</h2>
+      <a href="Home.html">Home</a>
+      <a href="Audi Official website/Home.html">Audi</a>
+      <a href="Rony/ro2.html">Rony</a>
+      <a href="Nour Beauty/index.html">Nour Beauty</a>
+      <a href="Yasmina/skinhome.html">Yasmina</a>
+    </div>
+  </header>
+  <div class="shop">
+    <h1>
+      SHOP NOW<span>,</span><br>ENJOY MORE!
+    </h1>
+    <h3>From skinecare to makeup, Cars to furniture.
+      <br> Find everything you need in one place.
+      <br> shoppinf now and treat yourself!
+    </h3>
+    <button
+  </div>
+
+
+
+
+
+
+
+
+
+
+  <script>
+    function toggleMenu() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
+
